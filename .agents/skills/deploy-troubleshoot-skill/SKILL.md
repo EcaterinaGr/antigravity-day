@@ -1,6 +1,7 @@
 ---
 name: deploy-troubleshoot-skill
 description: Deploy an ADK agent in GCP Agent Runtime following best practices and troubleshoot issues with the deployment
+---
 
 ## When to use this skill
 - When ask to deploy the current code
@@ -19,7 +20,7 @@ description: Deploy an ADK agent in GCP Agent Runtime following best practices a
   - Ensure distributed tracing is enabled for the agent
 3. Run the deployment using Cloud Build pipeline
 4. If the deployment fails:
-   - Do not guess the error. Use MCP server to fetch the exact error trace from Cloud Logging.
+   - Do not guess the error. Use google-cloud-logging MCP server to fetch the exact error trace from Cloud Logging.
    - Analyze the root cause based on the logs.
    - Apply the necessary code or configuration fixes.
    - Re-run the deployment and confirm success.
